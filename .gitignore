@@ -1,18 +1,46 @@
+# Environment secrets
 .env
 .env.local
-backups/
-logs/
+.env.*.local
+
+# Python packaging
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Byte-compiled / optimized / DLL files
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*.class
+
+# Test / coverage
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 .coverage
+.coverage.*
 htmlcov/
+
+# Logs
+logs/
+*.log
+
+# Backups
+backups/
 *.bak
 *.tmp
 tmp_input.txt
+
+# IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SQL backups (large binary files)
+*.sql.bak

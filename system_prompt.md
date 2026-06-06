@@ -37,8 +37,8 @@ Scripts, references, and assets are in each skill's subdirectories.
 
 | Artifact | Location | Notes |
 |----------|----------|-------|
-| `Starwars` database | MSSQL `10.20.42.103:1433` | 15 normalized tables, 807 SWAPI rows, FK-aware |
-| `SuperCompany` database | MSSQL `10.20.42.103:1433` | 1000 generated users, demo data |
+| `Starwars` database | MSSQL `DB_IP:1433 (from .env)` | 15 normalized tables, 807 SWAPI rows, FK-aware |
+| `SuperCompany` database | MSSQL `DB_IP:1433 (from .env)` | 1000 generated users, demo data |
 | `starwars_importer.py` | `src/` | Interactive menu: create DB, import (UPSERT), show, backup, truncate, drop |
 
 # Preferred Python Stack

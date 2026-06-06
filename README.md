@@ -1,4 +1,4 @@
-# CMD521 AI Demo — NetDevOps + Database Automation
+1# CMD521 AI Demo — NetDevOps + Database Automation
 
 A demo project showcasing AI-assisted network automation and MSSQL database
 engineering, with a built-in Star Wars API (SWAPI) → MSSQL data pipeline
@@ -51,9 +51,9 @@ CMD521_AI_demo/
 # Copy env template and fill in real credentials
 cp .env.example .env
 # Edit .env:
-#   DB_IP="10.20.42.103"
+#   DB_IP="127.0.0.1"
 #   DB_USER="sa"
-#   DB_PASSWORD="Qwerty-1"
+#   DB_PASSWORD="your_password"
 ```
 
 ### 2. Install dependencies
@@ -194,9 +194,9 @@ See `.agents/skills/swapi-client/SKILL.md`.
 `.env` (gitignored):
 
 ```ini
-DB_IP="10.20.42.103"
+DB_IP="your_mssql_host"
 DB_USER="sa"
-DB_PASSWORD="Qwerty-1"
+DB_PASSWORD="your_password"
 ```
 
 ## Logs
